@@ -14,7 +14,7 @@
       
         @keyframes slide-right-0 {
           from { width: 0; }
-          to { width: 676.90px; }
+          to { width: 676.93px; }
         }
         .bar-0 {
           animation: slide-right-0 1s cubic-bezier(0.2, 0, 0.2, 1) 0.2s forwards;
@@ -38,7 +38,7 @@
       
         @keyframes slide-right-2 {
           from { width: 0; }
-          to { width: 14.88px; }
+          to { width: 14.87px; }
         }
         .bar-2 {
           animation: slide-right-2 1s cubic-bezier(0.2, 0, 0.2, 1) 0.4s forwards;
@@ -74,7 +74,7 @@
       
         @keyframes slide-right-5 {
           from { width: 0; }
-          to { width: 1.35px; }
+          to { width: 1.34px; }
         }
         .bar-5 {
           animation: slide-right-5 1s cubic-bezier(0.2, 0, 0.2, 1) 0.7s forwards;
